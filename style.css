@@ -1,0 +1,315 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.banner{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.144),
+    rgb(0, 0, 0)), url(https://i.ytimg.com/vi/morZwUNwdbw/maxresdefault.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.navbar{
+    width: 100%;
+    display: flex;
+    position: relative;
+    padding: 10px 50px;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+}
+#logo{
+    width:150px;
+    color: #fff;
+   
+}
+li{
+    list-style: none;
+    display: inline;
+    margin: 0px 20px;
+    position: relative;
+    align-items: center;
+}
+li a{
+    text-decoration: none;
+    color:#fff;
+    font-size: 40px;
+    align-items: center;
+
+}
+.content{
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: #fff;
+}
+.content h1{
+    font-size: 60px;
+    word-spacing: 25px;
+}
+.content p{
+    font-size: 25px;
+    font-weight: 700;
+    margin: 20px;
+}
+#btn{
+    width: 200px;
+    padding: 16px 0;
+    margin: 20px 10px;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 30px;
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    cursor: pointer;
+    transition: all 1s;
+}
+#btn:hover{
+    border-color: aqua;
+    color: aqua;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+    transform: scale(1.1);
+    transition: all 1s;
+}
+li:hover{
+    transform: scale(1.5);
+    transition: all 1s;
+}
+li a:hover{
+    color: aqua;
+}
+
+
+
+
+
+
+.card-section{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgb(0, 0, 0),
+    rgba(0, 0, 0, 0)), url(https://i.ytimg.com/vi/Zrx8qfHS_HU/maxresdefault.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.card-container{
+    width: 100%;
+    display: flex;
+    position: relative;
+    padding: 150px 80px;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+
+}
+
+
+.card1{
+    width: 100%;
+    height: 500px;
+    margin: 20px 30px;
+    border: 1px red;
+    background-image: linear-gradient(rgb(0, 0, 0),
+    rgba(0, 0, 0, 0)), url(https://avatars.mds.yandex.net/get-autoru-vos/2174324/050f4964e2f0692cf6cfe31a203d5633/1200x900n);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.card2{
+    width: 100%;
+    height: 500px;
+    margin: 20px 30px;
+    border: 1px red;
+    background-image: linear-gradient(rgb(0, 0, 0),
+    rgba(0, 0, 0, 0)), url(https://i.pinimg.com/736x/fd/7e/aa/fd7eaa4b2306ad34f3a2201723b1df5f.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.card3{
+    width: 100%;
+    height: 500px;
+    margin: 20px 30px;
+    border: 1px red;
+    background-image: linear-gradient(rgb(0, 0, 0),
+    rgba(0, 0, 0, 0)), url(https://i.pinimg.com/originals/a0/45/19/a0451915fdc1ab62dd6e8f92a2a29ffe.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.card4{
+    width: 100%;
+    height: 500px;
+    margin: 20px 30px;
+    border: 1px red;
+    background-image: linear-gradient(rgb(0, 0, 0),
+    rgba(0, 0, 0, 0)), url(https://avatars.mds.yandex.net/get-autoru-reviews/1653876/7650afb0f7d6796376e517eb464f2b76/1200x900);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.card-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.card-text p{
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+}
+.card-btns{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.card-btns button{
+    width: 150px;
+    padding: 10px 10px;
+    background-color: transparent;
+    border: 2px solid red;
+    border-radius: 20px;
+    color: #fff;
+}
+.card1 h1{
+    color: transparent;
+    transition: all .9s;
+    display: block;
+}
+.card1:hover{
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url(https://avatars.mds.yandex.net/get-autoru-reviews/12020255/2f80a6f71c86a28cbc2d6cc684785841/1200x900);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.card1:hover .card-text p{
+    color: #fff;
+    transition: all .9s;
+    display:inline ;
+}
+.card1:hover h1{
+    display: block;
+    color: #fff;
+    transition: all 2.9s;
+}
+.card1:hover .card-btns button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all 0.5s;
+}
+
+
+
+
+
+
+.card2 h1{
+    color: transparent;
+    transition: all .9s;
+    display: block;
+}
+.card2:hover{
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url(https://i.pinimg.com/736x/14/cb/3d/14cb3dcb7440ae6f40fb0de956949e99.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.card2:hover .card-text p{
+    color: #fff;
+    transition: all .9s;
+    display:inline ;
+}
+.card2:hover h1{
+    display: block;
+    color: #fff;
+    transition: all 2.9s;
+}
+.card2:hover .card-btns button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all 0.5s;
+}
+
+
+
+
+
+
+
+.card3 h1{
+    color: transparent;
+    transition: all .9s;
+    display: block;
+}
+.card3:hover{
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url(https://i.pinimg.com/originals/52/d4/d7/52d4d70e580c0403fa65119500568b2c.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.card3:hover .card-text p{
+    color: #fff;
+    transition: all .9s;
+    display:inline ;
+}
+.card3:hover h1{
+    display: block;
+    color: #fff;
+    transition: all 2.9s;
+}
+.card3:hover .card-btns button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all 0.5s;
+}
+
+
+
+
+
+.card4 h1{
+    color: transparent;
+    transition: all .9s;
+    display: block;
+}
+.card4:hover{
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url(https://i.pinimg.com/736x/12/1e/81/121e81a714a047773e897ac18f7cfba4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.card4:hover .card-text p{
+    color: #fff;
+    transition: all .9s;
+    display:inline ;
+}
+.card4:hover h1{
+    display: block;
+    color: #fff;
+    transition: all 2.9s;
+}
+.card4:hover .card-btns button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all 0.5s;
+}
